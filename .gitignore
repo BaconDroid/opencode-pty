@@ -51,3 +51,7 @@ devenv.local.yaml
 
 # pre-commit
 .pre-commit-config.yaml
+
+# PR-Agent local-only files - never commit, never PR upstream
+.pr_agent.toml
+.github/workflows/pr-agent.yml
